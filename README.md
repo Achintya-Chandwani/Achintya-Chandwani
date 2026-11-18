@@ -1,5 +1,5 @@
 ## Hi there 👋,I'm Achintya Chandwani
-**A Passionate Software Engineer || Problem Solver || Frontend and Backend Devloper**
+**A Passionate Software Engineer || AI/ML Engineer || Problem Solver || Frontend and Backend Devloper**
 
 
 ## 🌐 Socials:
